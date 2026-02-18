@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        h1 {
+            text-indent: 65px;
+            text-transform: uppercase;
+        }
+
+        .un {
+            text-decoration: underline;
+        }
+
+        li {
+            text-decoration:line-through;
+        }
+        
+        .lt::first-letter {
+            color: red;
+            font-size: 50px;
+            font-weight: bold;
+        }
+
+        ::selection {
+            color: rgb(255, 255, 255);
+            background-color: blue;
+            font-size: 50px;
+            border-radius: 102px;
+        }
+        
+    </style>
+</head>
+
+<body>
+    <h1>Lorem ipsum dolor sit amet.</h1>
+    <p class="lt">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quo vero ratione explicabo, pariatur ea natus vel! Aut voluptas pariatur sint labore rem tempore provident minima. At impedit quis atque placeat.</p>
+    <ul>
+        <li>Lorem ipsum</li>
+        <li>Lorem ipsum</li>
+        <li>Lorem ipsum</li>
+    </ul>
+    <p class="un">Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic vitae iure, sunt quam, voluptatibus quidem beatae debitis in illo fuga veritatis atque esse voluptates quaerat consequuntur accusamus est vero optio!</p>
+</body>
+</html>
